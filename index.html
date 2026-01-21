@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <title>Заголовок страницы</title>
+    <meta name="description" content="" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/main.min.css" />
+  </head>
+
+  <body>
+    <svg width="0" height="0" class="hidden">
+      <symbol
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 30 30"
+        id="chevron-back"
+      >
+        <path
+          d="M17.5 8.75L11.25 15L17.5 21.25"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        ></path>
+      </symbol>
+      <symbol
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 30 30"
+        id="chevron-forward"
+      >
+        <path
+          d="M12.5 21.25L18.75 15L12.5 8.75"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        ></path>
+      </symbol>
+      <symbol
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 14 14"
+        id="close"
+      >
+        <path
+          d="M12.2636 0.263604C12.6151 -0.0878678 13.1856 -0.0878678 13.537 0.263604C13.8885 0.615076 13.8885 1.18557 13.537 1.53704L8.17376 6.90032L13.537 12.2636C13.8885 12.6151 13.8885 13.1856 13.537 13.537C13.1856 13.8885 12.6151 13.8885 12.2636 13.537L6.90032 8.17376L1.53704 13.537C1.18557 13.8885 0.615076 13.8885 0.263604 13.537C-0.0878678 13.1856 -0.0878678 12.6151 0.263604 12.2636L5.62688 6.90032L0.263604 1.53704C-0.087868 1.18557 -0.087868 0.615076 0.263604 0.263604C0.615076 -0.087868 1.18557 -0.087868 1.53704 0.263604L6.90032 5.62688L12.2636 0.263604Z"
+          fill="currentColor"
+        ></path>
+      </symbol>
+      <symbol
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 19 19"
+        id="plus"
+      >
+        <path
+          d="M8.48503 0.900461C8.48503 0.403405 8.88843 4.64008e-06 9.38548 4.47149e-06C9.88254 4.45042e-06 10.2859 0.403404 10.2859 0.900461L10.2859 8.48529L17.8708 8.48529C18.3678 8.48529 18.7712 8.88869 18.7712 9.38574C18.7712 9.8828 18.3678 10.2862 17.8708 10.2862L10.2859 10.2862L10.2859 17.871C10.2859 18.3681 9.88254 18.7715 9.38548 18.7715C8.88843 18.7715 8.48503 18.3681 8.48503 17.871L8.48503 10.2862L0.900202 10.2862C0.403145 10.2862 -0.000254698 9.8828 -0.000254719 9.38574C-0.000254698 8.88869 0.403145 8.48529 0.900202 8.48529L8.48503 8.48529L8.48503 0.900461Z"
+          fill="currentColor"
+        ></path>
+      </symbol>
+      <symbol
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 16 16"
+        id="whatsapp"
+      >
+        <path
+          d="M8.00036 0C6.54715 8.16825e-05 5.1214 0.395944 3.87618 1.14509C2.63096 1.89423 1.6133 2.96837 0.932446 4.25217C0.251596 5.53598 -0.0667287 6.98097 0.0116465 8.43202C0.0900216 9.88307 0.562137 11.2854 1.37731 12.4884L0.595494 15.5045L3.73902 14.7711C4.78851 15.4314 5.97713 15.8388 7.21106 15.961C8.44498 16.0833 9.69043 15.917 10.8491 15.4754C12.0077 15.0338 13.0479 14.3289 13.8874 13.4164C14.7269 12.5039 15.3428 11.4088 15.6865 10.2174C16.0302 9.02609 16.0923 7.77117 15.8678 6.55174C15.6433 5.3323 15.1385 4.18173 14.3931 3.19086C13.6477 2.19999 12.6822 1.39593 11.5727 0.84217C10.4633 0.288409 9.24033 9.88727e-05 8.00036 0ZM11.9343 12.3679C10.8153 12.8927 8.47905 12.6188 6.01776 10.5126C3.55647 8.40627 2.92512 6.14029 3.27056 4.95377C3.61599 3.76724 4.97315 3.54803 5.22917 3.60469C5.48519 3.66135 6.76543 5.69091 6.59099 5.92766C6.41654 6.16441 5.57388 7.00711 5.57388 7.00711C5.57388 7.00711 5.5384 7.86934 7.12063 9.2234C8.70286 10.5775 9.5493 10.4092 9.5493 10.4092C9.5493 10.4092 10.2517 9.44599 10.4587 9.23748C10.6656 9.02896 12.8687 9.9802 12.9643 10.2244C13.0598 10.4686 13.0533 11.8433 11.9343 12.3679Z"
+          fill="currentColor"
+        ></path>
+      </symbol>
+    </svg>
+
+    <div class="layout">
+      <header class="header header--absolute">
+        <div class="overlay"></div>
+        <div class="container">
+          <div class="header-wrap">
+            <a href="index.html" class="header-logo">
+              <img src="img/header-logo.png" alt="" />
+            </a>
+            <div class="header-group">
+              <p class="header-slogan">
+                Производство <br />
+                гофроупаковки
+              </p>
+              <div class="header-overlay">
+                <div class="container header-overlay-inner">
+                  <ul class="header-menu">
+                    <li>
+                      <a href="catalog.html">Наша продукция</a>
+                    </li>
+                    <li>
+                      <a href="delivery.html">Доставка и оплата</a>
+                    </li>
+                    <li>
+                      <a href="blog.html">Блог</a>
+                    </li>
+                    <li>
+                      <a href="#feedback">Контакты</a>
+                    </li>
+                  </ul>
+                  <div class="header-contacts">
+                    <div class="header-contacts-links">
+                      <a href="tel:+79031386797">+7 (903) 138-67-97</a>
+                      <a href="tel:+79256840300">+7 (925) 684-03-00</a>
+                    </div>
+                    <div class="header-contacts-group">
+                      <ul class="social">
+                        <li>
+                          <a href="#" class="social-link" target="_blank">
+                            <svg width="16" height="16">
+                              <use xlink:href="#whatsapp"></use>
+                            </svg>
+                          </a>
+                        </li>
+                      </ul>
+                      <button
+                        type="button"
+                        class="btn btn-sm btn-dark header-contacts-btn"
+                      >
+                        Перезвоните мне
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <button type="button" class="header-burger d-xl-none">
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+          </div>
+        </div>
+      </header>
+      <main class="main">
+        <section class="section">
+          <img src="img/hero-img-1.jpg" alt="" />
+          <div class="container"></div>
+        </section>
+      </main>
+      <footer class="footer"></footer>
+    </div>
+
+    <div class="modal fade" id="modal-1" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <button
+            type="button"
+            class="modal-close"
+            data-bs-dismiss="modal"
+            aria-label="Close"
+          >
+            <svg class="modal-close-icon">
+              <use xlink:href="#close-2"></use>
+            </svg>
+          </button>
+          <div class="modal-header">
+            <h2 class="modal-headline">Оставить заявку</h2>
+            <p class="modal-text">
+              Оставьте свои контакты <br class="d-sm-none" />
+              и мы с Вами свяжемся
+            </p>
+          </div>
+          <div class="modal-body">
+            <form class="modal-form js-form needs-validation" novalidate>
+              <label class="form-group">
+                <input
+                  type="text"
+                  class="form-control"
+                  name="name"
+                  placeholder="Ваше имя"
+                />
+                <div class="invalid-feedback">
+                  Поле обязательно для заполнения
+                </div>
+              </label>
+              <label class="form-group">
+                <input
+                  type="tel"
+                  class="form-control"
+                  name="tel"
+                  placeholder="Номер телефона"
+                  required
+                />
+                <div class="invalid-feedback">
+                  Поле обязательно для заполнения
+                </div>
+              </label>
+              <label class="form-group">
+                <input
+                  type="email"
+                  class="form-control"
+                  name="email"
+                  placeholder="E-mail"
+                />
+                <div class="invalid-feedback">
+                  Поле обязательно для заполнения
+                </div>
+              </label>
+              <button type="submit" class="btn btn-warning modal-form-btn">
+                Заказать звонок
+              </button>
+              <label class="form-checkbox">
+                <input
+                  type="checkbox"
+                  class="form-checkbox-input"
+                  checked
+                  required
+                />
+                <span class="form-checkbox-icon"></span>
+                <span class="form-checkbox-text">
+                  Я даю свое согласие на обработку данных и соглашаюсь с
+                  <a href="#" target="_blank">политикой конфиденциальности</a>
+                </span>
+              </label>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="modalSuccess" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content modal-content--success">
+          <button
+            type="button"
+            class="modal-close"
+            data-bs-dismiss="modal"
+            aria-label="Close"
+          >
+            <svg class="modal-close-icon">
+              <use xlink:href="#close-1"></use>
+            </svg>
+          </button>
+          <div class="modal-header">
+            <h2 class="modal-headline">Спасибо!</h2>
+            <p class="modal-text">Скоро вам перезвоним</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/imask@7.6.1/dist/imask.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
